@@ -16,6 +16,12 @@
   #title { top:18px; left:20px; }
   #title h1 { margin:0; font-size:20px; letter-spacing:.04em; }
   #title p { margin:4px 0 0; font-size:12.5px; color:var(--mute); }
+  #title p.credit { display:flex; align-items:center; flex-wrap:wrap; gap:4px 10px; margin-top:8px; font-size:12px; }
+  #title p.credit a { color:var(--mute); }
+  #title p.credit a:hover, #title p.credit a.video-link:hover { color:#fff; }
+  #title p.credit a.video-link { color:var(--accent); font-weight:600; text-decoration:underline; text-underline-offset:3px; white-space:nowrap; }
+  #title p.credit .visit-counter { display:flex; align-items:center; }
+  #title p.credit .visit-counter img { display:block; height:18px; width:auto; border-radius:4px; }
   #controls { left:50%; bottom:22px; transform:translateX(-50%); display:flex; gap:14px; align-items:center; flex-wrap:wrap; justify-content:center; width:min(860px, calc(100vw - 24px)); }
   #controls .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; justify-content:center; }
   #controls { flex-direction:column; gap:10px; }
@@ -38,7 +44,7 @@
   #infoEn { font-size:13px; color:var(--mute); font-style:italic; margin:2px 0 10px; }
   #infoDesc { font-size:14px; line-height:1.65; color:#d6deef; }
   #hint { right:20px; top:18px; font-size:12px; color:var(--mute); line-height:1.7; }
-  #credit { left:20px; top:92px; max-width:420px; font-size:11px; color:var(--mute); line-height:1.55; padding:10px 12px; }
+  #credit { left:20px; top:124px; max-width:420px; font-size:11px; color:var(--mute); line-height:1.55; padding:10px 12px; }
   #credit a { color:#9cc0ff; }
   #loading { position:fixed; inset:0; display:grid; place-items:center; font-size:16px; color:var(--mute); letter-spacing:.2em; }
   #licModal { position:fixed; inset:0; background:rgba(5,8,14,.7); display:none; place-items:center; z-index:50; }
@@ -63,6 +69,11 @@
 <div id="title" class="panel">
   <h1>人類膝蓋 3D 拆解</h1>
   <p>右膝・骨骼、關節軟骨、半月板、韌帶與肌肉　拖曳旋轉、滾輪縮放、點選構造看說明</p>
+  <p class="credit">
+    <span>由 <a href="https://www.youtube.com/@101%E4%BA%8B%E5%8B%99%E6%89%80" target="_blank" rel="noopener">101事務所</a> 製作</span>
+    <a class="video-link" href="https://youtu.be/UG-XP02KnXQ" target="_blank" rel="noopener">▶ 看這個模型的製作影片</a>
+    <a class="visit-counter" href="https://visitorbadge.io/status?path=Studio-101%2F3dknee" target="_blank" rel="noopener" title="網站瀏覽次數"><img src="https://api.visitorbadge.io/api/visitors?path=Studio-101%2F3dknee&label=VISITORS&labelColor=%230a0e18&countColor=%2300a3b8&style=flat-square" alt="" height="18" onerror="this.parentNode.style.display='none'"></a>
+  </p>
 </div>
 
 <div id="hint" class="panel">滑桿控制拆解程度<br>按 <b>H</b> 隱藏介面（錄影用）<br>按 <b>空白鍵</b> 播放／暫停</div>
@@ -71,7 +82,7 @@
   <b>模型資料</b><br>
   骨骼、肌肉、韌帶、半月板、關節囊：<a href="https://www.z-anatomy.com" target="_blank" rel="noopener">Z-Anatomy</a>
   （<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>），其骨骼與肌肉源自 BodyParts3D, © 2008 Life Science Integrated Database Center, CC BY-SA 2.1 Japan。<br>
-  關節軟骨：SPL Knee Atlas（MRI 分割，<a href="http://www.spl.harvard.edu/publications/item/view/1953" target="_blank" rel="noopener">來源</a>，3D Slicer License）。
+  關節軟骨：SPL Knee Atlas（MRI 分割，<a href="https://openanatomy.org/atlas-pages/atlas-spl-knee.html" target="_blank" rel="noopener">來源</a>，3D Slicer License）。
   <b>已修改</b>：鏡射、配準、平滑、減面；來自另一位個體，位置為近似對位。<br>
   本作品已裁切並改變構造位置，Z-Anatomy 部分同樣以 CC BY-SA 條款分享。僅供教育用途。
   <button id="licBtn" style="margin-top:6px;padding:3px 10px;font-size:11px">授權全文</button>
